@@ -1,4 +1,4 @@
-package chapter3
+package examples
 
 import (
 	"fmt"
@@ -6,7 +6,7 @@ import (
 )
 
 func Example1() {
-	var count int = 1
+	var count int = 5
 	go countdown(&count)
 
 	for count > 0 {

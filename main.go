@@ -1,9 +1,9 @@
 package main
 
 import (
-	"github.com/krattys/go-concurrency/chapter3"
+	"github.com/krattys/go-concurrency/chapter3/examples"
 )
 
 func main() {
-	chapter3.Example1()
+	examples.Example3()
 }
